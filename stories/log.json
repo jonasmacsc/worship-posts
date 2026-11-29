@@ -146,6 +146,15 @@
       "versao": "",
       "status": "publicado",
       "media_id": "18087032633528917"
+    },
+    {
+      "data": "2026-11-29",
+      "arquivo": "stories/2026-11-29/story_01.jpg",
+      "tipo": "versiculo",
+      "referencia": "Salmos 118:24",
+      "texto": "Este é o dia que fez o Senhor; regozijemo-nos e alegremo-nos nele.",
+      "versao": "ARC (conferido em bibliaonline.com.br e bible.com)",
+      "status": "aguardando aprovação"
     }
   ]
 }
