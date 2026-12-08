@@ -232,6 +232,15 @@
       "texto": "Faça do seu louvor uma oração hoje. Deus está perto para ouvir.",
       "versao": "",
       "status": "aguardando aprovação"
+    },
+    {
+      "data": "2026-12-08",
+      "arquivo": "stories/2026-12-08/story_01.jpg",
+      "tipo": "versiculo",
+      "referencia": "Salmos 121:2",
+      "texto": "O meu socorro vem do Senhor, que fez o céu e a terra.",
+      "versao": "ARA/ARC (conferido em bible.com e bibliaonline.com.br)",
+      "status": "aguardando aprovação"
     }
   ]
 }
