@@ -260,6 +260,15 @@
       "texto": "Pare por um instante e adore ao Senhor hoje. Ele se alegra em ouvir você.",
       "versao": "",
       "status": "aguardando aprovação"
+    },
+    {
+      "data": "2026-12-11",
+      "arquivo": "stories/2026-12-11/story_01.jpg",
+      "tipo": "versiculo",
+      "referencia": "Salmos 34:8",
+      "texto": "Provai e vede que o Senhor é bom",
+      "versao": "ARC (conferido em bible.com e bibliaonline.com.br)",
+      "status": "aguardando aprovação"
     }
   ]
 }
