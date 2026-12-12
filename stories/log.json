@@ -271,6 +271,15 @@
       "status": "publicado",
       "media_id": "18128909426473404",
       "publicado_em": "2026-12-11"
+    },
+    {
+      "data": "2026-12-12",
+      "arquivo": "stories/2026-12-12/story_01.jpg",
+      "tipo": "mensagem_de_fe",
+      "referencia": "",
+      "texto": "Deus vê o seu esforço, mesmo quando ninguém percebe.",
+      "versao": "",
+      "status": "aguardando aprovação"
     }
   ]
 }
