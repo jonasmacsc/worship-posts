@@ -289,6 +289,15 @@
       "texto": "Neste domingo, adore ao Senhor com todo o coração.",
       "versao": "",
       "status": "aguardando aprovação"
+    },
+    {
+      "data": "2026-12-14",
+      "arquivo": "stories/2026-12-14/story_01.jpg",
+      "tipo": "versiculo",
+      "referencia": "Salmos 119:105",
+      "texto": "Lâmpada para os meus pés é tua palavra, e luz para o meu caminho.",
+      "versao": "ARC/ACF (conferido em bibliaon.com e bibliaonline.com.br)",
+      "status": "aguardando aprovação"
     }
   ]
 }
