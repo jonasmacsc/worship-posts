@@ -300,6 +300,15 @@
       "status": "publicado",
       "media_id": "18117073277624453",
       "publicado_em": "2026-12-14"
+    },
+    {
+      "data": "2026-12-15",
+      "arquivo": "stories/2026-12-15/story_01.jpg",
+      "tipo": "mensagem_de_fe",
+      "referencia": "",
+      "texto": "Deus cuida de você hoje, até nos detalhes que ninguém vê.",
+      "versao": "",
+      "status": "aguardando aprovação"
     }
   ]
 }
