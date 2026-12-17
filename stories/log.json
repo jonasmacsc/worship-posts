@@ -318,6 +318,15 @@
       "texto": "No meio da semana, reserve um momento para louvar a Deus.",
       "versao": "",
       "status": "aguardando aprovação"
+    },
+    {
+      "data": "2026-12-17",
+      "arquivo": "stories/2026-12-17/story_01.jpg",
+      "tipo": "versiculo",
+      "referencia": "Lucas 1:37",
+      "texto": "Porque para Deus nada é impossível.",
+      "versao": "ARC (conferido em bible.com e bibliaon.com)",
+      "status": "aguardando aprovação"
     }
   ]
 }
